@@ -1,0 +1,1878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stackly payment </title>
+    <!-- CSS Files -->
+    
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <a href="./index.html">   
+            <img src="./white.webp" alt="Stackly Logo" style="height: 60px; ">
+          </a> 
+        <!-- div class="logo">Tech<span>Solutions</span></div> -->
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <ul class="nav-links" >
+
+                <li class="dropdown">
+                    <a href="javascript:void(0)" class="dropdown-btn">Home <i class="fa-solid fa-caret-down"></i></a>
+                
+                    <ul class="dropdown-content">
+                        <li><a href="./index.html">Home 1</a></li>
+                        <li><a href="./home2.html">Home 2</a></li>
+                    </ul>
+                </li>
+                
+
+                <!-- <li><a href="./404.html">recharge & bill payment</a></li> -->
+                <li><a href="./404.html">solutions</a></li>
+                <li><a href="./404.html">Features</a></li>
+                <li><a href="./404.html">Blogs</a></li>
+                <li><a href="./404.html">Pages</a></li>
+                
+
+            </ul>
+        </nav>
+
+        <!-- Toggle -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </header>
+
+
+
+<style>
+    /* ================= GLOBAL ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Poppins", sans-serif;
+    background: #f5f7fa;
+  }
+  
+  a { text-decoration: none; }
+  
+  ul { list-style: none; }
+  
+  
+  
+  
+  /* ================= HEADER ================= */
+  .header {
+    width: 100%;
+    padding: 18px 40px;
+    background: linear-gradient(135deg, #0b2c2f, #071a1d);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .logo span {
+    color: #00d4ff;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 25px;
+  }
+  
+  /* Dropdown Wrapper */
+  .dropdown {
+    position: relative;
+  }
+  
+  /* Dropdown Button */
+  .dropdown-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  
+  /* Desktop Hover */
+  @media (min-width: 901px) {
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+  }
+  
+  /* Dropdown Menu */
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 38px;
+    left: 0;
+    background: orange;
+    width: 160px;
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 999;
+  }
+  
+  .dropdown-content li a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+  }
+  
+  .dropdown-content li a:hover {
+    background: orange;
+  }
+  
+  /* Toggle */
+  .menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+  }
+  
+  li a{
+    color:white;
+  }
+  
+  
+  
+  /* ================= FOOTER ================= */
+  .footer {
+    background: linear-gradient(135deg, #0b2c2f, #071a1d);
+    padding-top: 40px;
+    color: white;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    flex-wrap: wrap;
+  }
+  
+  /* Footer Boxes */
+  .footer-box h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: white;
+  }
+  
+  .footer-box p, 
+  .footer-box a {
+    color: #e0e0e0;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .footer-box ul {
+    list-style: none;
+  }
+  
+  .footer-box ul li {
+    margin-bottom: 8px;
+  }
+  
+  .footer-box ul li a {
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .footer-box ul li a:hover {
+    color: white;
+  }
+  
+  
+  .footer-bottom {
+    text-align: center;
+    background: linear-gradient(135deg, #0b2c2f, #071a1d);
+    padding: 15px 0;
+  }
+  
+  .footer-social a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 18px;
+    width: 38px;
+    height: 38px;
+    text-align: center;
+    line-height: 38px;
+    border-radius: 50%;
+    /* background: white; */
+    color:linear-gradient(135deg, #0b2c2f, #071a1d);
+    border: 1px solid orange;
+    transition: 0.3s;
+  }
+  
+  .footer-social a:hover {
+    /* background: white; */
+    color: #000;
+    transform: translateY(-5px);
+  }
+  
+  /* Map */
+  .footer-box iframe {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    border: none;
+  }
+  
+  
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 900px) {
+  
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background:linear-gradient(135deg, #0b2c2f, #071a1d);
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        width: 200px;
+        padding: 20px;
+        border-radius: 10px;
+        z-index: 1000;
+    }
+  
+    .menu-toggle {
+        display: block;
+    }
+  
+    .footer-box {
+        width: 45%;
+        margin-bottom: 30px;
+    }
+  }
+  
+  @media (max-width: 500px) {
+    .footer-box {
+        width: 100%;
+    }
+  }
+  
+  
+  
+  
+  
+    .corp-hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b2c2f, #071a1d);
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.corp-hero-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* IMAGE */
+.corp-hero-image {
+  position: relative;
+  width: 52%;
+  overflow: hidden;
+  border-radius: 28px;
+}
+
+.corp-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.corp-hero-image:hover img {
+  transform: scale(1.08);
+}
+
+/* FLOATING CARD */
+.corp-stats {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  background: #fff;
+  padding: 18px 22px;
+  border-radius: 20px;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+  width: 200px;
+}
+
+.corp-avatars {
+  display: flex;
+  align-items: center;
+}
+
+.corp-avatars img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-right: -10px;
+}
+
+.corp-avatars span {
+  width: 34px;
+  height: 34px;
+  background: #0b8f8b;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.corp-stats h3 {
+  font-size: 36px;
+  margin: 12px 0 4px;
+  color: #0b2c2f;
+}
+
+.corp-stats p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* RIGHT CONTENT */
+.corp-hero-content {
+  width: 44%;
+  color: #fff;
+}
+
+.corp-tag {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #5eead4;
+  font-weight: 600;
+}
+
+.corp-title {
+  font-size: 56px;
+  font-weight: 800;
+  margin: 18px 0;
+  line-height: 1.1;
+  min-height: 160px;
+}
+
+.corp-title span {
+  color: #5eead4;
+}
+
+.corp-desc {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #cbd5d6;
+  max-width: 460px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .corp-title { font-size: 46px; }
+}
+
+@media (max-width: 900px) {
+  .corp-hero-wrap {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .corp-hero-image,
+  .corp-hero-content {
+    width: 100%;
+    text-align: center;
+  }
+
+  .corp-desc {
+    margin: auto;
+  }
+
+  .corp-stats {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 576px) {
+  .corp-title { font-size: 34px; }
+  .corp-stats { width: 180px; }
+}
+/* ------- */
+
+.exp-section {
+  padding: 120px 8%;
+  background: #071a1d;
+  color: #fff;
+}
+
+.exp-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.exp-heading {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.exp-heading span {
+  color: #5eead4;
+}
+
+.exp-subtext {
+  max-width: 650px;
+  margin: 18px auto 60px;
+  color: #cbd5d6;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* GRID */
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.exp-card {
+  background: #0b2c2f;
+  padding: 40px 28px;
+  border-radius: 22px;
+  text-align: left;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.exp-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.exp-icon {
+  font-size: 34px;
+  margin-bottom: 18px;
+}
+
+.exp-card h4 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.exp-card p {
+  font-size: 15px;
+  color: #cbd5d6;
+  line-height: 1.6;
+}
+
+/* HOVER */
+.exp-card:hover {
+  transform: translateY(-8px);
+  background: #6099a0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .exp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .exp-heading {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 600px) {
+  .exp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-heading {
+    font-size: 30px;
+  }
+
+  .exp-card {
+    text-align: center;
+  }
+}
+
+
+.partner-slide-section {
+  padding: 90px 0;
+  background: #f3f7f6;
+  overflow: hidden;
+}
+
+.partner-inner {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* CENTER TEXT */
+.partner-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  padding: 22px 36px;
+  border-radius: 50%;
+  text-align: center;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+  z-index: 2;
+}
+
+.partner-center p {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.partner-center span {
+  background: #0ea5a5;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.partner-center h4 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* SLIDER */
+.partner-slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.partner-track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  animation: slide-right 22s linear infinite;
+}
+
+/* LOGO BOX */
+.partner-logo {
+  min-width: 220px;
+  height: 80px;
+  background: #ffffff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #9aa5a6;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+/* ANIMATION */
+@keyframes slide-right {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .partner-center {
+    position: static;
+    transform: none;
+    margin: 0 auto 30px;
+    border-radius: 20px;
+  }
+
+  .partner-logo {
+    min-width: 160px;
+    height: 70px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .partner-track {
+    gap: 20px;
+  }
+}
+
+
+/* ===========================
+   SCROLL ANIMATION SYSTEM
+=========================== */
+
+.reveal-left,
+.reveal-right,
+.reveal-up {
+  opacity: 0;
+  transform: translate3d(0,0,0);
+  transition: all 0.9s ease;
+}
+
+/* Directions */
+.reveal-left {
+  transform: translateX(-80px);
+}
+
+.reveal-right {
+  transform: translateX(80px);
+}
+
+.reveal-up {
+  transform: translateY(60px);
+}
+
+/* Active state */
+.reveal-show {
+  opacity: 1;
+  transform: translateX(0) translateY(0);
+}
+
+/* Stagger feel */
+.reveal-up:nth-child(2) { transition-delay: .15s; }
+.reveal-up:nth-child(3) { transition-delay: .3s; }
+
+
+.corp-intro-section {
+  padding: 80px 0;
+  background: #f4f7f6;
+}
+
+.corp-intro-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+}
+
+/* LEFT IMAGE */
+.corp-image-wrap {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.corp-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* EXPERIENCE BOX */
+.corp-exp-box {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.corp-exp-box h3 {
+  font-size: 38px;
+  margin-bottom: 6px;
+}
+
+.corp-exp-box p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* RIGHT CONTENT */
+.corp-content-wrap {
+  background: #ffffff;
+  padding: 50px;
+  border-radius: 24px;
+}
+
+.corp-tag {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.corp-title {
+  font-size: 40px;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.corp-title span {
+  color: #2f8f8b;
+}
+
+/* LINK */
+.corp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #111;
+  text-decoration: none;
+  margin-bottom: 40px;
+}
+
+.corp-link span {
+  background: #111;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 50%;
+}
+
+/* BOTTOM CARDS */
+.corp-bottom-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.corp-testimonial {
+  background: #2f8f8b;
+  color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.corp-stars {
+  margin-bottom: 10px;
+}
+
+.corp-testimonial h5 {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+/* VIDEO */
+.corp-video-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.corp-video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.corp-play-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  color: #fff;
+  background: rgba(0,0,0,0.25);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .corp-intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .corp-title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 576px) {
+  .corp-content-wrap {
+    padding: 30px;
+  }
+
+  .corp-bottom-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .corp-exp-box {
+    position: static;
+    margin-top: 20px;
+  }
+}
+
+/* ===== SECTION ===== */
+.cx-solutions {
+  background: #081b1f;
+  padding: 80px 20px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.cx-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ===== HEADING ===== */
+.cx-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.cx-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px dashed #2ec4b6;
+  color: #2ec4b6;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.cx-heading h2 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.cx-heading h2 span {
+  color: #2ec4b6;
+}
+
+/* ===== CARDS ===== */
+.cx-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* ===== CARD ===== */
+.cx-card {
+  position: relative;
+  height: 420px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #0e2a2f;
+  cursor: pointer;
+}
+
+.cx-card img {
+  width: 120%;
+  height: 100%;
+  object-fit: cover;
+  animation: cx-marquee 8s linear infinite;
+}
+
+/* stop scroll on hover */
+.cx-card:hover img {
+  animation-play-state: paused;
+  transform: scale(1.1);
+  transition: 0.6s;
+}
+
+/* ===== ICON ===== */
+.cx-icon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.4);
+  padding: 14px;
+  border-radius: 50%;
+  font-size: 20px;
+  z-index: 2;
+}
+
+/* ===== OVERLAY ===== */
+.cx-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #000, transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: 0.5s;
+}
+
+.cx-card:hover .cx-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cx-overlay h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.cx-overlay p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.cx-overlay a {
+  margin-top: 14px;
+  color: #2ec4b6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ===== IMAGE AUTO SCROLL ===== */
+@keyframes cx-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-20%); }
+}
+
+/* ===== SCROLL ANIMATION ===== */
+.reveal-left { opacity: 0; transform: translateX(-80px); }
+.reveal-right { opacity: 0; transform: translateX(80px); }
+.reveal-bottom { opacity: 0; transform: translateY(80px); }
+
+.reveal-active {
+  opacity: 1;
+  transform: translate(0);
+  transition: 0.8s ease;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  .cx-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cx-heading h2 {
+    font-size: 28px;
+  }
+
+  .cx-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .cx-card {
+    height: 360px;
+  }
+}
+
+.cx-subtext {
+  max-width: 720px;
+  margin: 18px auto 0;
+  font-size: 15px;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+/* 6-card grid handling */
+.cx-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Larger screens */
+@media (min-width: 1400px) {
+  .cx-card {
+    height: 460px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 992px) {
+  .cx-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .cx-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .cx-subtext {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+}
+
+.pj-section {
+  padding: 90px 0;
+  background: #f3f7f6;
+}
+
+.pj-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.pj-header {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.pj-badge {
+  font-size: 50px;
+  font-weight: 600;
+  color: #2f8f8b;
+  letter-spacing: 1px;
+}
+
+.pj-header h2 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-top: 10px;
+}
+
+.pj-header h2 span {
+  color: #2f8f8b;
+}
+
+.pj-right p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.pj-btn {
+  display: inline-block;
+  background: #2f8f8b;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* GRID */
+.pj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.pj-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  height: 320px;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.9s ease;
+}
+
+.pj-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay */
+.pj-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  align-items: flex-end;
+  padding: 25px;
+  color: #fff;
+}
+
+.pj-overlay h3 {
+  font-size: 22px;
+}
+
+/* ENTRY DIRECTIONS */
+.from-top-left { transform: translate(-80px,-80px); }
+.from-top-right { transform: translate(80px,-80px); }
+.from-bottom-left { transform: translate(-80px,80px); }
+.from-bottom-right { transform: translate(80px,80px); }
+
+/* ACTIVE */
+.pj-show {
+  opacity: 1;
+  transform: translate(0,0);
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px){
+  .pj-header {
+    grid-template-columns: 1fr;
+  }
+  .pj-grid {
+    grid-template-columns: 1fr;
+  }
+  .pj-card {
+    height: 260px;
+  }
+  .pj-header h2 {
+    font-size: 32px;
+  }
+}
+
+
+.cf-section {
+  background: #e7f1ef;
+  padding: 90px 0;
+}
+
+.cf-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HEADER */
+.cf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.cf-header h2 {
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.cf-header span {
+  color: #2f8f8b;
+}
+
+/* NAV BUTTONS */
+.cf-nav {
+  display: flex;
+  gap: 10px;
+}
+
+.cf-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* SLIDER */
+.cf-slider-wrapper {
+  overflow: hidden;
+}
+
+.cf-slider {
+  display: flex;
+  gap: 25px;
+  transition: transform 0.6s ease;
+}
+
+/* CARD */
+.cf-card {
+  min-width: 340px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  position: relative;
+  opacity: 0.6;
+  transform: scale(0.95);
+  transition: 0.4s;
+}
+
+.cf-card.active {
+  opacity: 1;
+  transform: scale(1);
+  border: 2px solid #2f8f8b;
+}
+
+.cf-quote {
+  font-size: 50px;
+  color: #2f8f8b;
+}
+
+.cf-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 20px 0 30px;
+}
+
+/* USER */
+.cf-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cf-user img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .cf-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .cf-header h2 {
+    font-size: 32px;
+  }
+
+  .cf-card {
+    min-width: 85%;
+  }
+}
+
+
+
+</style>
+
+<section class="corp-hero">
+    <div class="corp-hero-wrap">
+  
+      <!-- LEFT IMAGE -->
+      <div class="corp-hero-image">
+        <img src="./single.webp" alt="Corporate Solutions">
+  
+        <!-- FLOATING STATS CARD -->
+        <div class="corp-stats">
+          <div class="corp-avatars">
+            <img src="./antony.webp">
+            <img src="./nithiya.webp">
+            <img src="./single.webp">
+            <span>+</span>
+          </div>
+          <h3><span id="corpCount">0</span>K</h3>
+          <p>Happy Customers</p>
+        </div>
+      </div>
+  
+      <!-- RIGHT CONTENT -->
+      <div class="corp-hero-content">
+        <span class="corp-tag">RECOGNIZED FOR EXCELLENCE</span>
+  
+        <h1 class="corp-title">
+          <span id="corpType"></span>
+        </h1>
+  
+        <p class="corp-desc">
+          We deliver innovative, data-driven corporate solutions
+          that enable sustainable growth, trust, and digital evolution.
+        </p>
+      </div>
+  
+    </div>
+  </section>
+
+
+  <section class="exp-section">
+    <div class="exp-container">
+  
+      <h2 class="exp-heading">
+        Choose the Best <br>
+        Empowering Business with <span>Expertise</span>
+      </h2>
+  
+      <p class="exp-subtext">
+        We combine strategy, technology, and creativity to deliver
+        impactful corporate solutions that drive measurable success.
+      </p>
+  
+      <div class="exp-grid">
+  
+        <div class="exp-card">
+          <div class="exp-icon">📊</div>
+          <h4>Strategic Planning</h4>
+          <p>
+            Data-backed insights and tailored roadmaps to accelerate
+            sustainable business growth.
+          </p>
+        </div>
+  
+        <div class="exp-card">
+          <div class="exp-icon">⚙️</div>
+          <h4>Process Optimization</h4>
+          <p>
+            Streamlined workflows and automation that improve efficiency
+            and reduce operational costs.
+          </p>
+        </div>
+  
+        <div class="exp-card">
+          <div class="exp-icon">🔐</div>
+          <h4>Secure Solutions</h4>
+          <p>
+            Enterprise-grade security and compliance ensuring trust,
+            reliability, and long-term stability.
+          </p>
+        </div>
+  
+        <div class="exp-card">
+          <div class="exp-icon">🚀</div>
+          <h4>Scalable Growth</h4>
+          <p>
+            Flexible solutions designed to evolve with your business
+            and future-ready expansion.
+          </p>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+
+  <section class="partner-slide-section">
+    <div class="partner-inner">
+  
+      <!-- CENTER CONTENT -->
+      <div class="partner-center">
+        <p>Join Over <span>1000+</span></p>
+        <h4>Companies With <strong>YourBrand</strong></h4>
+      </div>
+  
+      <!-- SLIDER -->
+      <div class="partner-slider">
+        <div class="partner-track">
+  
+          <div class="partner-logo">WEGLOT</div>
+          <div class="partner-logo">FLOMODIA</div>
+          <div class="partner-logo">TSE</div>
+          <div class="partner-logo">MONCE</div>
+          <div class="partner-logo">CLOUDIFY</div>
+  
+          <!-- DUPLICATE FOR LOOP -->
+          <div class="partner-logo">WEGLOT</div>
+          <div class="partner-logo">FLOMODIA</div>
+          <div class="partner-logo">TSE</div>
+          <div class="partner-logo">MONCE</div>
+          <div class="partner-logo">CLOUDIFY</div>
+  
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+  <section class="corp-intro-section">
+    <div class="corp-intro-grid">
+  
+      <!-- LEFT IMAGE -->
+      <div class="corp-image-wrap reveal-left">
+        <img src="./ab1.webp" alt="Corporate Team">
+  
+        <div class="corp-exp-box reveal-up">
+          <h3>13+</h3>
+          <p>Years of Experience<br>Driving Innovation</p>
+        </div>
+      </div>
+  
+      <!-- RIGHT CONTENT -->
+      <div class="corp-content-wrap reveal-right">
+  
+        <span class="corp-tag reveal-up">GET TO KNOW US</span>
+  
+        <h2 class="corp-title reveal-up">
+          Empowering Businesses with
+          <span>Innovation, Expertise</span>
+          and Lasting Success.
+        </h2>
+  
+        <a href="./404.html" class="corp-link reveal-up">
+          Learn More <span>↗</span>
+        </a>
+  
+        <div class="corp-bottom-cards">
+  
+          <div class="corp-testimonial reveal-up">
+            <div class="corp-stars">★★★★★</div>
+            <p>
+              We focus on building trusted partnerships through
+              strategy, innovation, and exceptional delivery.
+            </p>
+            <h5>Esther Howard</h5>
+            <span>Co-Founder</span>
+          </div>
+  
+          <div class="corp-video-card reveal-right">
+            <img src="./ai4.webp" alt="VIDEO">
+            <div class="corp-play-btn"></div>
+          </div>
+  
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+  
+  <section class="cx-solutions">
+    <div class="cx-container">
+  
+      <div class="cx-heading">
+        <span class="cx-badge">OUR SOLUTIONS</span>
+        <h2>
+          Solutions to Transform <span>Your Business</span>
+        </h2>
+        <p class="cx-subtext">
+          Enterprise-ready solutions designed to optimize operations,
+          enhance customer experience, and accelerate digital growth.
+        </p>
+      </div>
+  
+      <div class="cx-cards">
+  
+        <!-- CARD 1 -->
+        <div class="cx-card reveal-left">
+          <div class="cx-icon">👥</div>
+          <img src="./im2.webp" alt="">
+          <div class="cx-overlay">
+            <h3>Customer Experience</h3>
+            <p>Deliver personalized, seamless, and engaging customer journeys.</p>
+            <a href="./404.html">Know More →</a>
+          </div>
+        </div>
+  
+        <!-- CARD 2 -->
+        <div class="cx-card reveal-bottom">
+          <div class="cx-icon">📊</div>
+          <img src="./ai4.webp" alt="">
+          <div class="cx-overlay">
+            <h3>Data & Analytics</h3>
+            <p>Transform raw data into actionable business intelligence.</p>
+            <a href="./404.html">Know More →</a>
+          </div>
+        </div>
+  
+        <!-- CARD 3 -->
+        <div class="cx-card reveal-right">
+          <div class="cx-icon">🚀</div>
+          <img src="./ai3.webp" alt="">
+          <div class="cx-overlay">
+            <h3>Growth Strategy</h3>
+            <p>Scale faster with data-driven and performance-focused strategies.</p>
+            <a href="./404.html">Know More →</a>
+          </div>
+        </div>
+  
+        <!-- CARD 4 -->
+        <div class="cx-card reveal-left">
+          <div class="cx-icon">🔒</div>
+          <img src="./cybersecurity.webp" alt="">
+          <div class="cx-overlay">
+            <h3>Cyber Security</h3>
+            <p>Protect digital assets with enterprise-grade security solutions.</p>
+            <a href="./404.html">Know More →</a>
+          </div>
+        </div>
+  
+        <!-- CARD 5 -->
+        <div class="cx-card reveal-bottom">
+          <div class="cx-icon">⚙️</div>
+          <img src="./data analytics 1.webp" alt="">
+          <div class="cx-overlay">
+            <h3>Business Automation</h3>
+            <p>Automate workflows to improve efficiency and reduce costs.</p>
+            <a href="./404.html">Know More →</a>
+          </div>
+        </div>
+  
+        <!-- CARD 6 -->
+        <div class="cx-card reveal-right">
+          <div class="cx-icon">☁️</div>
+          <img src="./cloud1.webp" alt="">
+          <div class="cx-overlay">
+            <h3>Cloud Transformation</h3>
+            <p>Modernize infrastructure with scalable cloud-first solutions.</p>
+            <a href="./404.html">Know More →</a>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+
+
+  <section class="pj-section">
+    <div class="pj-container">
+  
+      <!-- HEADER -->
+      <div class="pj-header">
+        <span class="pj-badge">PROUD PROJECTS</span>
+        <h2>
+          Breaking Boundaries,<br>
+          Building <span>Dreams</span>.
+        </h2>
+  
+        <div class="pj-right">
+          <p>
+            We work closely with our clients to understand their unique needs
+            and craft tailored solutions that address real-world challenges.
+          </p>
+          <a href="./404.html" class="pj-btn">More Projects →</a>
+        </div>
+      </div>
+  
+      <!-- PROJECT GRID -->
+      <div class="pj-grid">
+  
+        <div class="pj-card from-top-left">
+          <img src="./event managemnt.webp" alt="">
+          <div class="pj-overlay">
+            <h3>Event Management</h3>
+          </div>
+        </div>
+  
+        <div class="pj-card from-top-right">
+          <img src="./digital marketing.webp" alt="">
+          <div class="pj-overlay">
+            <h3>Digital Marketing</h3>
+          </div>
+        </div>
+  
+        <div class="pj-card from-bottom-left">
+          <img src="./medical coding.webp" alt="">
+          <div class="pj-overlay">
+            <h3>Medical Coding</h3>
+          </div>
+        </div>
+  
+        <div class="pj-card from-bottom-right">
+          <img src="environment.webp" alt="">
+          <div class="pj-overlay">
+            <h3>Environmental Impact</h3>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+  
+  <section class="cf-section">
+    <div class="cf-container">
+  
+      <!-- HEADER -->
+      <div class="cf-header">
+        <h2>Success <span>Stories</span> Fuel<br>our Innovation.</h2>
+  
+        <div class="cf-nav">
+          <button class="cf-btn prev">‹</button>
+          <button class="cf-btn next">›</button>
+        </div>
+      </div>
+  
+      <!-- SLIDER -->
+      <div class="cf-slider-wrapper">
+        <div class="cf-slider">
+  
+          <!-- CARD 1 -->
+          <div class="cf-card">
+            <span class="cf-quote">“</span>
+            <p>
+              Working with Bexon has been a game-changer for our business.
+              Their professionalism and innovative solutions helped us
+              achieve goals faster than expected.
+            </p>
+            <div class="cf-user">
+              <img src="./nithiya.webp" alt="">
+              <div>
+                <strong>Guy Hawkins</strong>
+                <small>Founder</small>
+              </div>
+            </div>
+          </div>
+  
+          <!-- CARD 2 (ACTIVE CENTER) -->
+          <div class="cf-card active">
+            <span class="cf-quote">“</span>
+            <p>
+              The results we’ve seen after partnering with Bexon are beyond
+              expectations. Their expertise and commitment truly stand out.
+            </p>
+            <div class="cf-user">
+              <img src="./joe.webp" alt="">
+              <div>
+                <strong>Ralph Edwards</strong>
+                <small>CEO</small>
+              </div>
+            </div>
+          </div>
+  
+          <!-- CARD 3 -->
+          <div class="cf-card">
+            <span class="cf-quote">“</span>
+            <p>
+              We’ve worked with Bexon for years. Their proactive approach and
+              consistent delivery make them a trusted long-term partner.
+            </p>
+            <div class="cf-user">
+              <img src="./legend.webp" alt="">
+              <div>
+                <strong>Devon Lane</strong>
+                <small>Manager</small>
+              </div>
+            </div>
+          </div>
+  
+        </div>
+      </div>
+  
+    </div>
+  </section>
+
+  <!-- <footer> -->
+    <footer class="footer">
+        <div class="footer-container">
+    
+            <!-- Logo / About -->
+            <div class="footer-box">
+                <img src="./white.webp" alt="Stackly Logo" class="footer-logo"  style="height:60px;">
+   
+               
+                <!-- <p>We deliver secure, scalable and innovative IT services for global businesses.</p><br> -->
+    
+                <!-- Social Icons -->
+                <div class="footer-social">
+                    <a href="./404.html"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="./404.html"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="./404.html"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="./404.html"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+    
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="./index.html">Home </a></li>
+                    <!-- <li><a href="./404.html">recharge & bill payment</a></li> -->
+                    <li><a href="./404.html">Solutions</a></li>
+                  <li><a href="./404.html">Features</a></li>
+                  <li><a href="./404.html">Blogs</a></li>
+                  <li><a href="./404.html">Pages</a></li>
+                </ul>
+            </div>
+    
+            <!-- Address -->
+            <div class="footer-box">
+                <h3>Our Address</h3>
+                <p>
+                    MMR complex.<br>
+                    chinna tirupathi kovil street,<br>
+                    salem,Tamil nadu-636008<br>
+                    <!-- Bengaluru, Karnataka – 560066<br> -->
+                    India<br><br>
+    
+                    <strong>Phone:</strong> +91 98765 43210<br>
+                    <strong>Email:</strong> support@thestackly.com
+                </p>
+            </div>
+    
+            <!-- Google Map -->
+            <div class="footer-box">
+                <h3>Location</h3>
+                <iframe 
+                src="https://www.google.com/maps?q=Salem%20Tamil%20Nadu&output=embed"
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+    
+        </div>
+    
+        <div class="footer-bottom">
+            <p>© 2025 stackly | All Rights Reserved</p>
+        </div>
+    </footer>
+  
+  
+  
+  </body>
+  </html>
+  
+  
+
+  
+
+  <script>
+    /* TYPEWRITER */
+    const corpText = "Driving Excellence Through Evolution and Trust.";
+    let corpIndex = 0;
+    
+    function corpType() {
+      if (corpIndex < corpText.length) {
+        document.getElementById("corpType").innerHTML += corpText.charAt(corpIndex);
+        corpIndex++;
+        setTimeout(corpType, 60);
+      }
+    }
+    window.addEventListener("load", corpType);
+    
+    /* COUNT UP */
+    let count = 0;
+    const target = 30;
+    const counter = document.getElementById("corpCount");
+    
+    const countUp = setInterval(() => {
+      if (count < target) {
+        count++;
+        counter.innerText = count;
+      } else {
+        clearInterval(countUp);
+      }
+    }, 60);
+
+
+
+    // ------
+
+    const expCards = document.querySelectorAll(".exp-card");
+
+const expObserver = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+      }
+    });
+  },
+  { threshold: 0.2 }
+);
+
+expCards.forEach(card => expObserver.observe(card));
+
+
+const revealElements = document.querySelectorAll(
+  '.reveal-left, .reveal-right, .reveal-up'
+);
+
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal-show');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  {
+    threshold: 0.2
+  }
+);
+
+revealElements.forEach(el => {
+  revealObserver.observe(el);
+});
+
+
+const reveals = document.querySelectorAll(
+  '.reveal-left, .reveal-right, .reveal-bottom'
+);
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('reveal-active');
+    }
+  });
+}, { threshold: 0.2 });
+
+reveals.forEach(el => observer.observe(el));
+
+const pjCards = document.querySelectorAll('.pj-card');
+
+const pjObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('pj-show');
+    }
+  });
+}, { threshold: 0.25 });
+
+pjCards.forEach(card => pjObserver.observe(card));
+
+
+
+const slider = document.querySelector('.cf-slider');
+const cards = document.querySelectorAll('.cf-card');
+const nextBtn = document.querySelector('.next');
+const prevBtn = document.querySelector('.prev');
+
+let index = 1;
+
+function updateSlider() {
+  const cardWidth = cards[0].offsetWidth + 25;
+  slider.style.transform = `translateX(-${index * cardWidth}px)`;
+
+  cards.forEach(card => card.classList.remove('active'));
+  cards[index].classList.add('active');
+}
+
+nextBtn.onclick = () => {
+  if (index < cards.length - 1) {
+    index++;
+    updateSlider();
+  }
+};
+
+prevBtn.onclick = () => {
+  if (index > 0) {
+    index--;
+    updateSlider();
+  }
+};
+
+updateSlider();
+// TOGGLE MENU
+const toggleBtn = document.getElementById("menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+toggleBtn.addEventListener("click", () => {
+    if (navLinks.style.display === "flex") {
+        navLinks.style.display = "none";
+    } else {
+        navLinks.style.display = "flex";
+    }
+});
+
+// MOBILE DROPDOWN CLICK
+const dropdownBtn = document.querySelector(".dropdown-btn");
+const dropdownMenu = document.querySelector(".dropdown-content");
+
+dropdownBtn.addEventListener("click", (e) => {
+    e.preventDefault(); 
+    dropdownMenu.style.display =
+        dropdownMenu.style.display === "block" ? "none" : "block";
+});
+
+    </script>
+    
